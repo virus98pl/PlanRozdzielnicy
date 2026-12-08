@@ -35,6 +35,9 @@ h3{font-size:1.3rem}
 p{margin:.7em 0 0;max-width:62ch}
 .s{color:var(--szary)}
 header{background:var(--karta)}
+.kawa{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 18px;padding:11px 18px;background:#ffd84a;color:var(--tusz);text-decoration:none;text-align:center;line-height:1.35}
+.kawa b{font:600 1.02rem var(--nag);background:var(--tusz);color:#fff;padding:7px 14px;border-radius:5px;white-space:nowrap}
+.kawa:hover b{background:#34465a}
 nav{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding-block:16px}
 nav b{font:600 1.2rem var(--nag);margin-right:auto}
 nav a{color:var(--tusz);text-decoration:none;padding:4px 0}
@@ -80,6 +83,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 </style>
 </head>
 <body>
+<a class="kawa" href="https://buymeacoffee.com/kamilmrowka89" target="_blank" rel="noopener"><span>Ten program powstaje po godzinach i działa na kofeinę.</span><b>☕ Postaw mi kawę</b></a>
 <header>
 <nav class="w"><b>Plan rozdzielnicy</b><a href="#program">Program</a><a href="#wydruk">Wydruki</a><a href="#aktywacja">Aktywacja</a><a href="#pytania">Pytania</a></nav>
 <div class="zyly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
@@ -91,6 +95,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <div>
 <p>Układasz aparaty na szynie, łączysz je przewodami i drukujesz dokumentację. Program po polsku, dla elektryków.</p>
 <div class="akcje"><a class="b" href="https://github.com/virus98pl/PlanRozdzielnicy/releases/latest/download/PlanRozdzielnicy.zip">Pobierz na Windows</a><a class="b j" href="#aktywacja">Jak dostać klucz</a></div>
+<p class="maly"><b>Klucz dostajesz za wpłatę min. 20&nbsp;zł na dowolną zbiórkę charytatywną.</b></p>
 <p class="maly">Windows 10 lub 11, 64-bit. Plik ZIP, ok. 67 MB, bez instalacji.</p>
 </div>
 </div>
@@ -142,12 +147,12 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 </section>
 
 <div class="akt" id="aktywacja"><div class="w">
-<h2>Od pobrania do działania</h2>
-<p>Program działa po wpisaniu klucza. Jeden klucz to jeden komputer.</p>
+<h2>Klucz za dobry uczynek</h2>
+<p>Nie sprzedaję licencji. Wpłać co najmniej 20&nbsp;zł na dowolną zbiórkę charytatywną i przyślij potwierdzenie, a odeślę Ci klucz. Jeden klucz to jeden komputer.</p>
 <ol>
-<li><h3>Pobierz i rozpakuj</h3><p>Prawy klik na ZIP, „Wyodrębnij wszystkie”, potem uruchom PlanRozdzielnicy.exe.</p></li>
-<li><h3>Skopiuj ID komputera</h3><p>Program pokaże je przy pierwszym uruchomieniu.</p></li>
-<li><h3>Wyślij ID</h3><p id="kanal">Wyślij je osobie, od której masz program.</p></li>
+<li><h3>Pobierz i uruchom</h3><p>Prawy klik na ZIP, „Wyodrębnij wszystkie”, potem PlanRozdzielnicy.exe. Program pokaże ID komputera.</p></li>
+<li><h3>Wpłać na zbiórkę</h3><p>Minimum 20&nbsp;zł na dowolną zbiórkę charytatywną. Wybierasz ją sam i płacisz prosto na nią.</p></li>
+<li><h3>Wyślij ID i potwierdzenie</h3><p id="kanal">Wyślij je osobie, od której masz program.</p></li>
 <li><h3>Wklej klucz</h3><p>Dostaniesz go w odpowiedzi. Wklejasz, klikasz „Aktywuj” i gotowe.</p></li>
 </ol>
 <div class="akcje"><a class="b" id="wa" hidden>Napisz na WhatsApp</a><a class="b" id="tg" hidden>Napisz na Telegramie</a><a class="b j" id="em" hidden>Napisz e-mail</a></div>
@@ -156,6 +161,9 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 
 <section id="pytania" class="w">
 <h2>Pytania</h2><div style="margin-top:24px">
+<details><summary>Na jaką zbiórkę wpłacić?</summary><p>Na dowolną charytatywną, którą sam wybierzesz. Pieniądze idą prosto na zbiórkę, nie do mnie.</p></details>
+<details><summary>Co ma być widać na potwierdzeniu?</summary><p>Nazwa zbiórki, kwota i data. Numer konta, adres i inne prywatne dane zasłoń.</p></details>
+<details><summary>Czy kawa liczy się jako wpłata za klucz?</summary><p>Nie. Kawa to dobrowolne podziękowanie dla mnie, a klucz jest za wpłatę na zbiórkę.</p></details>
 <details><summary>Windows ostrzega przed nieznanym wydawcą. Dlaczego?</summary><p>Program nie ma płatnego certyfikatu podpisu. Jeśli plik pobrałeś z tej strony, kliknij „Więcej informacji”, a potem „Uruchom mimo to”.</p></details>
 <details><summary>Jak zaktualizować program?</summary><p>Program sam powie, że jest nowa wersja. Klikasz „Aktualizuj teraz”. Plany, własne aparaty i licencja zostają.</p></details>
 <details><summary>Co po wymianie komputera albo dysku?</summary><p>ID komputera się zmieni, więc potrzebny będzie nowy klucz. Wyślij nowe ID tak samo jak za pierwszym razem.</p></details>
@@ -166,19 +174,19 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <div class="w kon"><h2>Ułóż swoją pierwszą rozdzielnicę</h2><a class="b" href="https://github.com/virus98pl/PlanRozdzielnicy/releases/latest/download/PlanRozdzielnicy.zip">Pobierz na Windows</a></div>
 </main>
 <div class="zyly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-<footer><div class="w"><p>Plan rozdzielnicy pomaga w planowaniu i dokumentacji. Za dobór aparatów, wykonanie i pomiary odpowiada osoba z uprawnieniami. Zrzuty pokazują przykładowy plan.</p><p style="margin-top:12px"><a href="https://buymeacoffee.com/kamilmrowka89" target="_blank" rel="noopener" style="color:#fff">☕ Podoba Ci się program? Możesz postawić mi kawę</a></p></div></footer>
+<footer><div class="w"><p>Plan rozdzielnicy pomaga w planowaniu i dokumentacji. Za dobór aparatów, wykonanie i pomiary odpowiada osoba z uprawnieniami. Zrzuty pokazują przykładowy plan.</p></div></footer>
 <script>
 // KONTAKT – jedyne miejsce do zmiany. Puste = przycisk ukryty.
 const WHATSAPP = "";   // numer z kierunkowym, same cyfry, np. 48...
 const TELEGRAM = "noobtrader_89";   // nazwa bez @
 const EMAIL = "virus98pl@gmail.com";
-const txt = encodeURIComponent("Dzień dobry, proszę o klucz do programu Plan rozdzielnicy.\nID komputera: \nImię i nazwisko / firma: ");
+const txt = encodeURIComponent("Dzień dobry, proszę o klucz do programu Plan rozdzielnicy.\nID komputera: \nImię i nazwisko / firma: \nZbiórka, na którą wpłaciłem/am (potwierdzenie w załączniku): ");
 const pokaz = (id, url) => { const a = document.getElementById(id); a.href = url; a.target = "_blank"; a.rel = "noopener"; a.hidden = false; };
 if (WHATSAPP) pokaz("wa", "https://wa.me/" + WHATSAPP + "?text=" + txt);
 if (TELEGRAM) pokaz("tg", "https://t.me/" + TELEGRAM + "?text=" + txt);
 if (EMAIL) { pokaz("em", "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Klucz do programu Plan rozdzielnicy") + "&body=" + txt.replace(/%0A/g, "%0D%0A")); document.getElementById("em").removeAttribute("target"); }
 const ad = document.getElementById("adresy"); ad.textContent = [TELEGRAM && "Telegram: @" + TELEGRAM, EMAIL && "e-mail: " + EMAIL].filter(Boolean).join(", "); ad.hidden = !ad.textContent;
 const k = [WHATSAPP && "WhatsApp", TELEGRAM && "Telegram", EMAIL && "e-mail"].filter(Boolean).join("” albo „Wyślij przez ");
-if (k) document.getElementById("kanal").textContent = "Kliknij w programie „Wyślij przez " + k + "”. Możesz też napisać przyciskiem poniżej i wkleić ID.";
+if (k) document.getElementById("kanal").textContent = "Kliknij w programie „Wyślij przez " + k + "” i dołącz potwierdzenie wpłaty. Możesz też napisać przyciskiem poniżej.";
 </script>
 </body></html>
