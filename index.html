@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan rozdzielnicy – program dla elektryków na Windows</title>
+<meta name="description" content="Układasz aparaty na szynie, prowadzisz przewody, drukujesz schemat, opis i etykiety. Program po polsku na Windows 10 i 11.">
+<link rel="canonical" href="https://virus98pl.github.io/PlanRozdzielnicy/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://virus98pl.github.io/PlanRozdzielnicy/">
+<meta property="og:title" content="Plan rozdzielnicy – program dla elektryków">
+<meta property="og:description" content="Układasz aparaty na szynie, prowadzisz przewody, drukujesz schemat, opis i etykiety. Po polsku, na Windows 10 i 11.">
+<meta property="og:image" content="https://virus98pl.github.io/PlanRozdzielnicy/img/fb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Plan rozdzielnicy: aparaty na szynie z przewodami">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 31 29H1z' fill='%23ffd21f' stroke='%23111' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='m18 9-6 10h4l-2 7 7-10h-4z' fill='%23111'/%3E%3C/svg%3E">
+<style>
+:root{--tlo:#e9edf0;--karta:#fff;--tusz:#17212b;--szary:#52606d;--linia:#c5ced6;--n:#1b57b0;--l1:#7a3e1c;--l2:#22262a;--l3:#8d969e;--zo:#f2cf1d;--zi:#2f8f3a;
+--nag:Bahnschrift,"DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;--tekst:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+--pe:repeating-linear-gradient(90deg,var(--zi) 0 14px,var(--zo) 14px 28px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--tlo);color:var(--tusz);font:17px/1.6 var(--tekst)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--n)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--n);outline-offset:3px}
+.w{max-width:1180px;margin:0 auto;padding-inline:24px}
+h1,h2,h3{font-family:var(--nag);line-height:1.1;margin:0;text-wrap:balance;font-weight:600}
+h1{font-size:clamp(2.4rem,5.4vw,4.1rem)}
+h2{font-size:clamp(1.75rem,3.2vw,2.5rem)}
+h3{font-size:1.3rem}
+p{margin:.7em 0 0;max-width:62ch}
+.s{color:var(--szary)}
+header{background:var(--karta)}
+nav{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding-block:16px}
+nav b{font:600 1.2rem var(--nag);margin-right:auto}
+nav a{color:var(--tusz);text-decoration:none;padding:4px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+/* pięć żył: L1 L2 L3 N PE */
+.zyly{display:grid;gap:4px}
+.zyly i{height:5px;background:var(--l1)}
+.zyly i:nth-child(2){background:var(--l2)}.zyly i:nth-child(3){background:var(--l3)}.zyly i:nth-child(4){background:var(--n)}.zyly i:nth-child(5){background:var(--pe)}
+.hero{padding-block:52px 0}
+.hero .g{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 56px;align-items:end}
+.hero p{font-size:1.13rem;margin:0}
+.akcje{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.b{display:inline-block;font:600 1.08rem/1.2 var(--nag);padding:15px 22px;border-radius:5px;border:2px solid var(--n);text-decoration:none;background:var(--n);color:#fff}
+.b:hover{background:#12428a;border-color:#12428a}
+.b.j{background:transparent;color:var(--n)}.b.j:hover{background:#dfe8f5}
+.maly{font-size:.93rem;color:var(--szary)}
+.hero .maly{font-size:.93rem;margin-top:12px}
+.okno{display:block;border:1px solid var(--linia);border-radius:6px;overflow:hidden;background:#fff}
+.hero .okno{margin-top:40px;border-radius:6px 6px 0 0;border-bottom:0}
+section{padding-block:76px 0}
+.f{display:grid;grid-template-columns:5fr 7fr;gap:28px 56px;align-items:center}
+.f.o{grid-template-columns:7fr 5fr}.f.o>div:first-child{order:2}
+ul{margin:.9em 0 0;padding-left:1.15em;max-width:60ch}li{margin:.35em 0}li::marker{color:var(--n)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:28px;align-items:start}
+.duo h3{margin-top:16px}.duo p{margin-top:.35em}
+.duo .okno img{width:100%;height:400px;object-fit:contain;object-position:center;padding:14px}
+.duo .caly{grid-column:1/-1}.duo .caly .okno img{height:auto;padding:0}
+.akt{background:var(--karta);margin-top:84px;padding-block:68px}
+ol{list-style:none;counter-reset:k;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+ol li{counter-increment:k;margin:0;border-top:5px solid var(--l1);padding-top:16px}
+ol li:nth-child(2){border-color:var(--l2)}ol li:nth-child(3){border-color:var(--l3)}ol li:nth-child(4){border-color:var(--n)}
+ol li::before{content:counter(k);font:600 1.9rem/1 var(--nag)}
+ol h3{margin-top:8px}ol p{font-size:1rem}
+details{border-top:1px solid var(--linia);padding:16px 0}
+details:last-child{border-bottom:1px solid var(--linia)}
+summary{cursor:pointer;font:600 1.15rem var(--nag)}
+.kon{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding-block:76px}
+footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0;max-width:85ch;font-size:.93rem}
+[hidden]{display:none!important}
+@media(max-width:860px){.kon .b{text-align:center}.hero .g,.f,.f.o,.duo,.kon{grid-template-columns:1fr}.f.o>div:first-child{order:0}ol{grid-template-columns:1fr 1fr}section{padding-block:56px 0}.duo .okno img{height:auto}.hero{padding-top:34px}}
+@media(max-width:520px){.w{padding-inline:18px}ol{grid-template-columns:1fr}.akcje .b{flex:1 1 100%;text-align:center}nav b{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<nav class="w"><b>Plan rozdzielnicy</b><a href="#program">Program</a><a href="#wydruk">Wydruki</a><a href="#aktywacja">Aktywacja</a><a href="#pytania">Pytania</a></nav>
+<div class="zyly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+</header>
+<main>
+<div class="w hero">
+<div class="g">
+<h1>Rozdzielnica gotowa na ekranie, zanim weźmiesz wkrętak</h1>
+<div>
+<p>Układasz aparaty na szynie, łączysz je przewodami i drukujesz dokumentację. Program po polsku, dla elektryków.</p>
+<div class="akcje"><a class="b" href="https://github.com/virus98pl/PlanRozdzielnicy/releases/latest/download/PlanRozdzielnicy.zip">Pobierz na Windows</a><a class="b j" href="#aktywacja">Jak dostać klucz</a></div>
+<p class="maly">Windows 10 lub 11, 64-bit. Plik ZIP, ok. 67 MB, bez instalacji.</p>
+</div>
+</div>
+<a class="okno" href="img/plan.webp"><picture><source media="(max-width:640px)" srcset="img/plan-tel.webp" width="640" height="740"><img src="img/plan.webp" width="1600" height="1000" alt="Okno programu: po lewej katalog aparatów, w środku dwie szyny z aparatami i przewodami, po prawej właściwości wyłącznika F3"></picture></a>
+</div>
+
+<section id="program" class="w f">
+<div><h2>Przewody i kable tak, jak w szafie</h2>
+<p>Każda żyła ma kolor, przekrój i numer. Widać, z którego zacisku wychodzi i gdzie się kończy.</p>
+<ul><li>Kable wchodzą z góry, z dołu, z boków albo z tyłu szafy.</li><li>Przedział kablowy z boku? Dodajesz szynę pionową.</li><li>Kabel ma własną nazwę i numer, niezależne od obwodu.</li></ul></div>
+<a class="okno" href="img/kable.webp"><img loading="lazy" src="img/kable.webp" width="945" height="715" alt="Szyna z aparatami i pod nią kable od W0 do W9 rozszyte na żyły"></a>
+</section>
+
+<section class="w">
+<h2>Nie ma czegoś w katalogu? Dodajesz sam</h2>
+<p>W katalogu jest ponad 500 pozycji: nadprądowe, różnicowoprądowe, ograniczniki przepięć, styczniki, złączki, smart home i inne. Resztę wpisujesz w prostym oknie.</p>
+<div class="duo">
+<div><a class="okno" href="img/aparat.webp"><img loading="lazy" src="img/aparat.webp" width="930" height="879" alt="Okno Własny aparat z nazwą, szerokością i listą zacisków"></a><h3>Własny aparat</h3><p class="s">Podajesz szerokość i zaciski. Program od razu pokazuje, jak aparat będzie wyglądał.</p></div>
+<div><a class="okno" href="img/kabel.webp"><img loading="lazy" src="img/kabel.webp" width="930" height="803" alt="Okno Własny kabel z typem BiT 500, liczbą żył i przekrojem"></a><h3>Własny kabel</h3><p class="s">Typ, linka albo drut, przekrój i do 40 żył z własnymi oznaczeniami.</p></div>
+</div>
+</section>
+
+<section class="w f o">
+<div><h2>Sprawdza plan, zanim zrobisz to na obiekcie</h2>
+<p>Jeden przycisk „Kompiluj” i dostajesz listę uwag z propozycją poprawki.</p>
+<ul><li>obciążenie różnicówek i rozkład na fazy</li><li>spadek napięcia i pętla zwarcia dla wpisanych długości kabli</li><li>ochrona przeciwprzepięciowa, bilans ciepła i wolne miejsce</li></ul>
+<p class="maly">Wyniki są orientacyjne. Nie zastępują projektu ani pomiarów.</p></div>
+<a class="okno" href="img/kompiluj.webp"><img loading="lazy" src="img/kompiluj.webp" width="1600" height="1000" alt="Lista uwag pod planem: zero błędów i jedno ostrzeżenie o ograniczniku przepięć"></a>
+</section>
+
+<section id="wydruk" class="w">
+<h2>Dokumentacja z tego samego planu</h2>
+<p>Zmieniasz aparat na szynie, a schemat, listy i etykiety zmieniają się razem z nim. Drukujesz, zapisujesz PDF albo eksportujesz DXF.</p>
+<div class="duo">
+<div><a class="okno" href="img/sld.webp"><img loading="lazy" src="img/sld.webp" width="900" height="790" alt="Schemat jednokreskowy z obwodami F1 do F9"></a><h3>Schemat jednokreskowy</h3><p class="s">Powstaje sam, z opisami obwodów i typami kabli.</p></div>
+<div><a class="okno" href="img/przod.webp"><img loading="lazy" src="img/przod.webp" width="1130" height="1075" alt="Widok rozdzielnicy z przodu z maskownicą i zaślepkami"></a><h3>Widok z przodu</h3><p class="s">Maskownica z opisami i zaślepkami, z kodem QR.</p></div>
+<div class="caly"><a class="okno" href="img/lista.webp"><img loading="lazy" src="img/lista.webp" width="1567" height="456" alt="Lista kabli z nazwą, kierunkiem, typem, długością i opisem"></a><h3>Lista kabli</h3><p class="s">Nazwa, typ, długość, skąd wchodzi i do czego jest podłączony.</p></div>
+</div>
+</section>
+
+<section class="w f o">
+<div><h2>Etykiety do naklejenia</h2><p>Na aparaty, zaślepki i przewody. Drukujesz w skali 1:1, wycinasz i naklejasz, bez przepisywania opisów.</p></div>
+<a class="okno" href="img/etykiety.webp"><img loading="lazy" src="img/etykiety.webp" width="920" height="460" alt="Arkusz etykiet na aparaty w skali jeden do jednego"></a>
+</section>
+
+<section class="w f">
+<div><h2>Także jacht i łódź</h2><p>Osobny katalog Marine: akumulatory, ładowanie, obwody 12 V i zasilanie z kei. Program liczy też, na ile wystarczy akumulator.</p></div>
+<a class="okno" href="img/marine.webp"><img loading="lazy" src="img/marine.webp" width="1600" height="1000" alt="Plan instalacji jachtu z akumulatorem i obwodami 12 V"></a>
+</section>
+
+<div class="akt" id="aktywacja"><div class="w">
+<h2>Od pobrania do działania</h2>
+<p>Program działa po wpisaniu klucza. Jeden klucz to jeden komputer.</p>
+<ol>
+<li><h3>Pobierz i rozpakuj</h3><p>Prawy klik na ZIP, „Wyodrębnij wszystkie”, potem uruchom PlanRozdzielnicy.exe.</p></li>
+<li><h3>Skopiuj ID komputera</h3><p>Program pokaże je przy pierwszym uruchomieniu.</p></li>
+<li><h3>Wyślij ID</h3><p id="kanal">Wyślij je osobie, od której masz program.</p></li>
+<li><h3>Wklej klucz</h3><p>Dostaniesz go w odpowiedzi. Wklejasz, klikasz „Aktywuj” i gotowe.</p></li>
+</ol>
+<div class="akcje"><a class="b" id="wa" hidden>Napisz na WhatsApp</a><a class="b j" id="tg" hidden>Napisz na Telegramie</a></div>
+</div></div>
+
+<section id="pytania" class="w">
+<h2>Pytania</h2><div style="margin-top:24px">
+<details><summary>Windows ostrzega przed nieznanym wydawcą. Dlaczego?</summary><p>Program nie ma płatnego certyfikatu podpisu. Jeśli plik pobrałeś z tej strony, kliknij „Więcej informacji”, a potem „Uruchom mimo to”.</p></details>
+<details><summary>Jak zaktualizować program?</summary><p>Program sam powie, że jest nowa wersja. Klikasz „Aktualizuj teraz”. Plany, własne aparaty i licencja zostają.</p></details>
+<details><summary>Co po wymianie komputera albo dysku?</summary><p>ID komputera się zmieni, więc potrzebny będzie nowy klucz. Wyślij nowe ID tak samo jak za pierwszym razem.</p></details>
+<details><summary>Czy działa na telefonie albo Macu?</summary><p>Nie. Potrzebny jest komputer z Windows 10 lub 11.</p></details>
+<details><summary>Brakuje mi funkcji albo aparatu. Gdzie to zgłosić?</summary><p>W programie jest przycisk „Zgłoś uwagę”.</p></details>
+</div></section>
+
+<div class="w kon"><h2>Ułóż swoją pierwszą rozdzielnicę</h2><a class="b" href="https://github.com/virus98pl/PlanRozdzielnicy/releases/latest/download/PlanRozdzielnicy.zip">Pobierz na Windows</a></div>
+</main>
+<div class="zyly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<footer><div class="w"><p>Plan rozdzielnicy pomaga w planowaniu i dokumentacji. Za dobór aparatów, wykonanie i pomiary odpowiada osoba z uprawnieniami. Zrzuty pokazują przykładowy plan.</p></div></footer>
+<script>
+// KONTAKT – jedyne miejsce do zmiany. Puste = przycisk ukryty.
+const WHATSAPP = "";   // numer z kierunkowym, same cyfry, np. 48...
+const TELEGRAM = "";   // nazwa bez @
+const txt = encodeURIComponent("Dzień dobry, proszę o klucz do programu Plan rozdzielnicy.\nID komputera: \nImię i nazwisko / firma: ");
+const pokaz = (id, url) => { const a = document.getElementById(id); a.href = url; a.target = "_blank"; a.rel = "noopener"; a.hidden = false; };
+if (WHATSAPP) pokaz("wa", "https://wa.me/" + WHATSAPP + "?text=" + txt);
+if (TELEGRAM) pokaz("tg", "https://t.me/" + TELEGRAM + "?text=" + txt);
+const k = [WHATSAPP && "WhatsApp", TELEGRAM && "Telegram"].filter(Boolean).join(" albo ");
+if (k) document.getElementById("kanal").textContent = "Wyślij je przez " + k + ". Przycisk poniżej otworzy gotową wiadomość, wystarczy wkleić ID.";
+</script>
+</body></html>
