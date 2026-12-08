@@ -150,7 +150,8 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <li><h3>Wyślij ID</h3><p id="kanal">Wyślij je osobie, od której masz program.</p></li>
 <li><h3>Wklej klucz</h3><p>Dostaniesz go w odpowiedzi. Wklejasz, klikasz „Aktywuj” i gotowe.</p></li>
 </ol>
-<div class="akcje"><a class="b" id="wa" hidden>Napisz na WhatsApp</a><a class="b j" id="tg" hidden>Napisz na Telegramie</a></div>
+<div class="akcje"><a class="b" id="wa" hidden>Napisz na WhatsApp</a><a class="b" id="tg" hidden>Napisz na Telegramie</a><a class="b j" id="em" hidden>Napisz e-mail</a></div>
+<p class="maly" id="adresy" hidden></p>
 </div></div>
 
 <section id="pytania" class="w">
@@ -169,12 +170,15 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <script>
 // KONTAKT – jedyne miejsce do zmiany. Puste = przycisk ukryty.
 const WHATSAPP = "";   // numer z kierunkowym, same cyfry, np. 48...
-const TELEGRAM = "";   // nazwa bez @
+const TELEGRAM = "noobtrader_89";   // nazwa bez @
+const EMAIL = "virus98pl@gmail.com";
 const txt = encodeURIComponent("Dzień dobry, proszę o klucz do programu Plan rozdzielnicy.\nID komputera: \nImię i nazwisko / firma: ");
 const pokaz = (id, url) => { const a = document.getElementById(id); a.href = url; a.target = "_blank"; a.rel = "noopener"; a.hidden = false; };
 if (WHATSAPP) pokaz("wa", "https://wa.me/" + WHATSAPP + "?text=" + txt);
 if (TELEGRAM) pokaz("tg", "https://t.me/" + TELEGRAM + "?text=" + txt);
-const k = [WHATSAPP && "WhatsApp", TELEGRAM && "Telegram"].filter(Boolean).join(" albo ");
-if (k) document.getElementById("kanal").textContent = "Wyślij je przez " + k + ". Przycisk poniżej otworzy gotową wiadomość, wystarczy wkleić ID.";
+if (EMAIL) { pokaz("em", "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Klucz do programu Plan rozdzielnicy") + "&body=" + txt.replace(/%0A/g, "%0D%0A")); document.getElementById("em").removeAttribute("target"); }
+const ad = document.getElementById("adresy"); ad.textContent = [TELEGRAM && "Telegram: @" + TELEGRAM, EMAIL && "e-mail: " + EMAIL].filter(Boolean).join(", "); ad.hidden = !ad.textContent;
+const k = [WHATSAPP && "WhatsApp", TELEGRAM && "Telegram", EMAIL && "e-mail"].filter(Boolean).join("” albo „Wyślij przez ");
+if (k) document.getElementById("kanal").textContent = "Kliknij w programie „Wyślij przez " + k + "”. Możesz też napisać przyciskiem poniżej i wkleić ID.";
 </script>
 </body></html>
