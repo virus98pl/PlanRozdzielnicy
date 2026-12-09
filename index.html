@@ -76,6 +76,12 @@ details:last-child{border-bottom:1px solid var(--linia)}
 summary{cursor:pointer;font:600 1.15rem var(--nag)}
 .kon{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding-block:76px}
 footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0;max-width:85ch;font-size:.93rem}
+.part{background:var(--karta);border:1px solid var(--linia);border-top:5px solid var(--n);border-radius:6px;margin-top:34px;padding:22px 26px;display:grid;grid-template-columns:1fr auto;gap:14px 34px;align-items:center}
+.part h2{font-size:clamp(1.35rem,2.4vw,1.8rem)}.part p{margin-top:.4em;font-size:1rem}
+.loga{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:center;justify-content:center}
+.loga a{display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--linia);border-radius:6px;padding:14px 22px;min-width:200px;height:84px;transition:box-shadow .15s}
+.loga a:hover{box-shadow:0 3px 14px #17212b26}.loga img{height:42px;width:auto;max-width:240px}
+@media(max-width:860px){.part{grid-template-columns:1fr}}
 [hidden]{display:none!important}
 @media(max-width:860px){.kon .b{text-align:center}.hero .g,.f,.f.o,.duo,.kon{grid-template-columns:1fr}.f.o>div:first-child{order:0}ol{grid-template-columns:1fr 1fr}section{padding-block:56px 0}.duo .okno img{height:auto}.hero{padding-top:34px}}
 @media(max-width:520px){.w{padding-inline:18px}ol{grid-template-columns:1fr}.akcje .b{flex:1 1 100%;text-align:center}nav b{flex-basis:100%}}
@@ -85,7 +91,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <body>
 <a class="kawa" href="https://buymeacoffee.com/kamilmrowka89" target="_blank" rel="noopener"><span>Ten program powstaje po godzinach i działa na kofeinę.</span><b>☕ Postaw mi kawę</b></a>
 <header>
-<nav class="w"><b>Plan rozdzielnicy</b><a href="#program">Program</a><a href="#wycena">Wycena</a><a href="#smart">Smart home</a><a href="#wydruk">Wydruki</a><a href="#aktywacja">Aktywacja</a><a href="#pytania">Pytania</a></nav>
+<nav class="w"><b>Plan rozdzielnicy</b><a href="#program">Program</a><a href="#wycena">Wycena</a><a href="#smart">Smart home</a><a href="#partnerzy">Partnerzy</a><a href="#wydruk">Wydruki</a><a href="#aktywacja">Aktywacja</a><a href="#pytania">Pytania</a></nav>
 <div class="zyly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 </header>
 <main>
@@ -102,6 +108,17 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <a class="okno" href="img/plan.webp"><picture><source media="(max-width:640px)" srcset="img/plan-tel.webp" width="640" height="740"><img src="img/plan.webp" width="1600" height="1000" alt="Okno programu: po lewej katalog aparatów, w środku dwie szyny z aparatami i przewodami, po prawej właściwości wyłącznika F3"></picture></a>
 </div>
 
+<section id="partnerzy" class="w" style="padding-top:0">
+<div class="part">
+<div><h2>Dziękuję producentom, którzy pomagają</h2>
+<p>Te firmy udostępniły swoje rysunki i zgodziły się na ich użycie. Dzięki temu ich moduły wyglądają w programie jak prawdziwe, z zaciskami w tych samych miejscach co na obudowie. Polecam ich sprzęt.</p></div>
+<div class="loga">
+<a href="https://grenton.com/" target="_blank" rel="noopener" title="Grenton – system smart home (moduły Grenton 2.0 narysowane z plików CAD od producenta)"><img src="img/grenton.svg" width="190" height="46" alt="Grenton"></a>
+<a href="https://smartbob.pl/" target="_blank" rel="noopener" title="SMARTBOB – polski producent sterowników smart home (rysunki z instrukcji producenta)"><img src="img/smartbob.svg" width="230" height="41" alt="SMARTBOB"></a>
+</div>
+</div>
+<p class="maly">Jesteś producentem i chcesz, żeby Twoje aparaty wyglądały w programie wiernie? Napisz – Twoje logo też może się tu znaleźć.</p>
+</section>
 <section id="program" class="w f">
 <div><h2>Przewody i kable tak, jak w szafie</h2>
 <p>Każda żyła ma kolor, przekrój i numer. Widać, z którego zacisku wychodzi i gdzie się kończy.</p>
