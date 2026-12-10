@@ -82,6 +82,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 .loga a{display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--linia);border-radius:6px;padding:14px 22px;min-width:200px;height:84px;transition:box-shadow .15s}
 .loga a:hover{box-shadow:0 3px 14px #17212b26}.loga img{height:42px;width:auto;max-width:240px}
 @media(max-width:860px){.part{grid-template-columns:1fr}}
+.stopka{margin-top:.7em;font-size:.9rem}.stopka a{color:inherit}
 [hidden]{display:none!important}
 @media(max-width:860px){.kon .b{text-align:center}.hero .g,.f,.f.o,.duo,.kon{grid-template-columns:1fr}.f.o>div:first-child{order:0}ol{grid-template-columns:1fr 1fr}section{padding-block:56px 0}.duo .okno img{height:auto}.hero{padding-top:34px}}
 @media(max-width:520px){.w{padding-inline:18px}ol{grid-template-columns:1fr}.akcje .b{flex:1 1 100%;text-align:center}nav b{flex-basis:100%}}
@@ -91,7 +92,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <body>
 <a class="kawa" href="https://buymeacoffee.com/kamilmrowka89" target="_blank" rel="noopener"><span>Ten program powstaje po godzinach i działa na kofeinę.</span><b>☕ Postaw mi kawę</b></a>
 <header>
-<nav class="w"><b>Plan rozdzielnicy</b><a href="#program">Program</a><a href="#wycena">Wycena</a><a href="#smart">Smart home</a><a href="#partnerzy">Partnerzy</a><a href="#wydruk">Wydruki</a><a href="#aktywacja">Aktywacja</a><a href="#pytania">Pytania</a></nav>
+<nav class="w"><b>Plan rozdzielnicy</b><a href="#program">Program</a><a href="#wycena">Wycena</a><a href="#smart">Smart home</a><a href="#partnerzy">Podziękowania</a><a href="#wydruk">Wydruki</a><a href="#aktywacja">Aktywacja</a><a href="#pytania">Pytania</a></nav>
 <div class="zyly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 </header>
 <main>
@@ -111,10 +112,10 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <section id="partnerzy" class="w" style="padding-top:0">
 <div class="part">
 <div><h2>Dziękuję producentom, którzy pomagają</h2>
-<p>Te firmy udostępniły swoje rysunki i zgodziły się na ich użycie. Dzięki temu ich moduły wyglądają w programie jak prawdziwe, z zaciskami w tych samych miejscach co na obudowie. Polecam ich sprzęt.</p></div>
+<p>Te firmy udostępniły swoje rysunki i zgodziły się na ich użycie. Dzięki temu ich moduły wyglądają w programie jak prawdziwe, z zaciskami w tych samych miejscach co na obudowie. Polecam ich sprzęt.</p><p class="maly">Firmy nie płacą za to miejsce i nie są wydawcami programu. W zamian za grafiki pokazuję tu ich logo.</p></div>
 <div class="loga">
-<a href="https://grenton.com/" target="_blank" rel="noopener" title="Grenton – system smart home (moduły Grenton 2.0 narysowane z plików CAD od producenta)"><img src="img/grenton.svg" width="190" height="46" alt="Grenton"></a>
-<a href="https://smartbob.pl/" target="_blank" rel="noopener" title="SMARTBOB – polski producent sterowników smart home (rysunki z instrukcji producenta)"><img src="img/smartbob.svg" width="230" height="41" alt="SMARTBOB"></a>
+<a href="https://grenton.com/" target="_blank" rel="noopener sponsored" title="Grenton – system smart home (moduły Grenton 2.0 narysowane z plików CAD od producenta)"><img src="img/grenton.svg" width="190" height="46" alt="Grenton"></a>
+<a href="https://smartbob.pl/" target="_blank" rel="noopener sponsored" title="SMARTBOB – polski producent sterowników smart home (rysunki z instrukcji producenta)"><img src="img/smartbob.svg" width="230" height="41" alt="SMARTBOB"></a>
 </div>
 </div>
 <p class="maly">Jesteś producentem i chcesz, żeby Twoje aparaty wyglądały w programie wiernie? Napisz – Twoje logo też może się tu znaleźć.</p>
@@ -197,7 +198,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <h2>Pytania</h2><div style="margin-top:24px">
 <details><summary>Na jaką zbiórkę wpłacić?</summary><p>Na dowolną charytatywną, którą sam wybierzesz. Pieniądze idą prosto na zbiórkę, nie do mnie.</p></details>
 <details><summary>Jak długo czeka się na klucz?</summary><p>Każdą licencję sprawdzam ręcznie, więc czasem trwa to dłużej. Jeśli po 7 dniach nie masz odpowiedzi, napisz ponownie e-mailem – wiadomość mogła zaginąć.</p></details>
-<details><summary>Co ma być widać na potwierdzeniu?</summary><p>Nazwa zbiórki, kwota i data. Numer konta, adres i inne prywatne dane zasłoń.</p></details>
+<details><summary>Co ma być widać na potwierdzeniu?</summary><p>Nazwa zbiórki, kwota i data. Numer konta, adres i inne prywatne dane zasłoń. Nie podawaj imienia i nazwiska – wystarczy nick. Wiadomość i potwierdzenie usuwam zaraz po wysłaniu klucza.</p></details>
 <details><summary>Czy kawa liczy się jako wpłata za klucz?</summary><p>Nie. Kawa to dobrowolne podziękowanie dla mnie, a klucz jest za wpłatę na zbiórkę.</p></details>
 <details><summary>Windows ostrzega przed nieznanym wydawcą. Dlaczego?</summary><p>Program nie ma płatnego certyfikatu podpisu. Jeśli plik pobrałeś z tej strony, kliknij „Więcej informacji”, a potem „Uruchom mimo to”.</p></details>
 <details><summary>Jak zaktualizować program?</summary><p>Program sam powie, że jest nowa wersja. Klikasz „Aktualizuj teraz”. Plany, własne aparaty i licencja zostają.</p></details>
@@ -209,13 +210,13 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <div class="w kon"><h2>Ułóż swoją pierwszą rozdzielnicę</h2><a class="b" href="https://github.com/virus98pl/PlanRozdzielnicy/releases/latest/download/PlanRozdzielnicy.zip">Pobierz na Windows</a></div>
 </main>
 <div class="zyly" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-<footer><div class="w"><p>Plan rozdzielnicy pomaga w planowaniu i dokumentacji. Za dobór aparatów, wykonanie i pomiary odpowiada osoba z uprawnieniami. Zrzuty pokazują przykładowy plan.</p></div></footer>
+<footer><div class="w"><p>Plan rozdzielnicy pomaga w planowaniu i dokumentacji. Za dobór aparatów, wykonanie i pomiary odpowiada osoba z uprawnieniami. Zrzuty pokazują przykładowy plan.</p><p class="stopka">© 2026 Kamil Mrówka · <a href="licencja.html">Warunki licencji</a> · <a href="prywatnosc.html">Prywatność</a> · <a href="licencje-skladnikow.txt">Licencje składników</a> · Strona nie używa ciasteczek ani statystyk.</p></div></footer>
 <script>
 // KONTAKT – jedyne miejsce do zmiany. Puste = przycisk ukryty.
 const WHATSAPP = "";   // numer z kierunkowym, same cyfry, np. 48...
 const TELEGRAM = "noobtrader_89";   // nazwa bez @
 const EMAIL = "virus98pl@gmail.com";
-const txt = encodeURIComponent("Dzień dobry, proszę o klucz do programu Plan rozdzielnicy.\nID komputera: \nImię i nazwisko / firma: \nZbiórka, na którą wpłaciłem/am (potwierdzenie w załączniku): ");
+const txt = encodeURIComponent("Dzień dobry, proszę o klucz do programu Plan rozdzielnicy.\nID komputera: \nNazwa użytkownika (nieobowiązkowo, bez imienia i nazwiska): \nZbiórka, na którą wpłaciłem/am (potwierdzenie w załączniku): ");
 const pokaz = (id, url) => { const a = document.getElementById(id); a.href = url; a.target = "_blank"; a.rel = "noopener"; a.hidden = false; };
 if (WHATSAPP) pokaz("wa", "https://wa.me/" + WHATSAPP + "?text=" + txt);
 if (TELEGRAM) pokaz("tg", "https://t.me/" + TELEGRAM + "?text=" + txt);
