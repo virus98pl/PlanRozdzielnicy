@@ -193,6 +193,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <li><h3>Wklej klucz</h3><p>Dostaniesz go w odpowiedzi. Wklejasz, klikasz „Aktywuj” i gotowe.</p></li>
 </ol>
 <p class="maly"><b>Licencje weryfikuję ręcznie</b>, więc czas oczekiwania na klucz może się wydłużyć. Jeśli po 7 dniach nie dostaniesz odpowiedzi, napisz ponownie e-mailem na kamilmrowka@proton.me.</p>
+<p class="maly"><b>Nie wysyłaj pełnego potwierdzenia z banku.</b> Wystarczy przycięty obraz z nazwą zbiórki, kwotą i datą, bez imion, numerów kont i transakcji.</p>
 <div class="akcje"><a class="b" id="wa" hidden>Napisz na WhatsApp</a><a class="b" id="tg" hidden>Napisz na Telegramie</a><a class="b j" id="em" hidden>Napisz e-mail</a></div>
 <p class="maly" id="adresy" hidden></p>
 </div></div>
@@ -203,7 +204,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <details><summary>Jak długo czeka się na klucz?</summary><p>Każdą licencję sprawdzam ręcznie, więc czasem trwa to dłużej. Jeśli po 7 dniach nie masz odpowiedzi, napisz ponownie e-mailem – wiadomość mogła zaginąć.</p></details>
 <details><summary>Co ma być widać na potwierdzeniu?</summary><p>Nazwa zbiórki, kwota i data. Numer konta, adres i inne prywatne dane zasłoń. Nie podawaj imienia i nazwiska – wystarczy nick. Wiadomość i potwierdzenie usuwam zaraz po wysłaniu klucza.</p></details>
 <details><summary>Czy kawa liczy się jako wpłata za klucz?</summary><p>Nie. Kawa to dobrowolne podziękowanie dla mnie, a klucz jest za wpłatę na zbiórkę.</p></details>
-<details><summary>Windows ostrzega przed nieznanym wydawcą. Dlaczego?</summary><p>Program nie ma płatnego certyfikatu podpisu. Jeśli plik pobrałeś z tej strony, kliknij „Więcej informacji”, a potem „Uruchom mimo to”.</p></details>
+<details><summary>Windows ostrzega przed nieznanym wydawcą. Dlaczego?</summary><p>Program nie ma płatnego certyfikatu podpisu, więc Windows nie zna wydawcy. Zanim go uruchomisz, sprawdź, czy masz oryginalny plik:</p><ol><li>Pobieraj tylko z tej strony albo z <a href="https://github.com/Kamilvibecoding/PlanRozdzielnicy/releases/latest">wydań na GitHubie</a>, nie z plików przesłanych przez innych.</li><li>W folderze z pobranym plikiem otwórz terminal i wpisz <code>certutil -hashfile PlanRozdzielnicy.zip SHA256</code>.</li><li>Porównaj wynik z sumą SHA-256 w opisie wydania na GitHubie. Musi być taki sam.</li></ol><p>Jeśli suma się zgadza i ufasz temu źródłu, wybierz „Więcej informacji” i „Uruchom mimo to”. Jeśli się nie zgadza, nie uruchamiaj pliku i napisz do mnie. Kolejne aktualizacje program sprawdza już sam.</p></details>
 <details><summary>Jak zaktualizować program?</summary><p>Program sam powie, że jest nowa wersja. Klikasz „Aktualizuj teraz”. Plany, własne aparaty i licencja zostają.</p></details>
 <details><summary>Co po wymianie komputera albo dysku?</summary><p>ID komputera się zmieni, więc potrzebny będzie nowy klucz. Wyślij nowe ID tak samo jak za pierwszym razem.</p></details>
 <details><summary>Czy działa na telefonie albo Macu?</summary><p>Nie. Potrzebny jest komputer z Windows 10 lub 11.</p></details>
