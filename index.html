@@ -63,6 +63,7 @@ ul{margin:.9em 0 0;padding-left:1.15em;max-width:60ch}li{margin:.35em 0}li::mark
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:28px;align-items:start}
 .duo h3{margin-top:16px}.duo p{margin-top:.35em}
 .duo .okno img{width:100%;height:400px;object-fit:contain;object-position:center;padding:14px}
+.duo.mon .okno{border:8px solid #1b1f24;border-radius:10px}.duo.mon .okno img{height:auto;padding:0;display:block}
 .duo .caly{grid-column:1/-1}.duo .caly .okno img{height:auto;padding:0}
 .akt{background:var(--karta);margin-top:84px;padding-block:68px}
 ol{list-style:none;counter-reset:k;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
@@ -130,6 +131,16 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <a class="okno" href="img/kable.webp"><img loading="lazy" src="img/kable.webp" width="1600" height="1000" alt="Szyna z aparatami i pod nią kable od W0 do W9 rozszyte na żyły"></a>
 </section>
 
+<section id="monitory" class="w">
+<h2>Dwa monitory, jeden plan</h2>
+<p>Przyciskiem „2 ekrany” otwierasz drugie okno z tym samym planem i przesuwasz je na drugi monitor. Pracujesz w obu, a zmiany od razu widać w jednym i drugim.</p>
+<div class="duo mon">
+<div><a class="okno" href="img/okno1.webp"><img loading="lazy" src="img/okno1.webp" width="1600" height="1000" alt="Główne okno programu z rozdzielnicą R1 główna"></a><h3>Monitor 1: rozdzielnica główna</h3><p class="s">Tu otwierasz i zapisujesz plany oraz drukujesz.</p></div>
+<div><a class="okno" href="img/okno2.webp"><img loading="lazy" src="img/okno2.webp" width="1600" height="1000" alt="Drugie okno programu z rozdzielnicą R2 garaż z tego samego planu"></a><h3>Monitor 2: garaż</h3><p class="s">Druga rozdzielnica z tego samego projektu. Dodajesz w niej aparaty i przewody tak samo jak w głównym oknie.</p></div>
+<div class="caly"><a class="okno" href="img/okno3.webp"><img loading="lazy" src="img/okno3.webp" width="1600" height="1000" alt="Drugie okno z zakładką Obwody: obciążenie różnicówek Q1, Q2 i Q3 oraz wyniki kontroli"></a><h3>Albo tabela obwodów</h3><p class="s">Na jednym ekranie układasz aparaty, na drugim widzisz obciążenie różnicówek i faz.</p></div>
+</div>
+</section>
+
 <section class="w">
 <h2>Nie ma czegoś w katalogu? Dodajesz sam</h2>
 <p>W katalogu jest ponad 600 pozycji: nadprądowe, różnicowoprądowe, ograniczniki przepięć, styczniki, złączki, smart home i inne. Resztę wpisujesz w prostym oknie.</p>
@@ -142,9 +153,9 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <section class="w f o">
 <div><h2>Sprawdza plan, zanim zrobisz to na obiekcie</h2>
 <p>Jeden przycisk „Kompiluj” i dostajesz listę uwag z propozycją poprawki.</p>
-<ul><li>obciążenie różnicówek i rozkład na fazy</li><li>spadek napięcia i pętla zwarcia dla wpisanych długości kabli</li><li>ochrona przeciwprzepięciowa, bilans ciepła i wolne miejsce</li></ul>
+<ul><li>obciążenie różnicówek i rozkład na fazy</li><li>spadek napięcia i pętla zwarcia dla wpisanych długości kabli</li><li>ochrona przeciwprzepięciowa, bilans ciepła i wolne miejsce</li><li>osobno: czego program nie sprawdził i jakich danych brakuje</li></ul>
 <p class="maly">Wyniki są orientacyjne. Nie zastępują projektu ani pomiarów.</p></div>
-<a class="okno" href="img/kompiluj.webp"><img loading="lazy" src="img/kompiluj.webp" width="1600" height="1000" alt="Lista uwag pod planem: zero błędów i jedno ostrzeżenie o ograniczniku przepięć"></a>
+<a class="okno" href="img/kompiluj.webp"><img loading="lazy" src="img/kompiluj.webp" width="1600" height="1000" alt="Lista uwag pod planem: zero błędów, jedno ostrzeżenie o ograniczniku przepięć i dwie pozycje „nie sprawdzono”"></a>
 </section>
 
 <section id="wycena" class="w f o">
@@ -167,7 +178,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 <h2>Dokumentacja z tego samego planu</h2>
 <p>Zmieniasz aparat na szynie, a schemat, listy i etykiety zmieniają się razem z nim. Drukujesz, zapisujesz PDF albo eksportujesz DXF.</p>
 <div class="duo">
-<div><a class="okno" href="img/sld.webp"><img loading="lazy" src="img/sld.webp" width="776" height="682" alt="Schemat jednokreskowy z obwodami F1 do F9"></a><h3>Schemat jednokreskowy</h3><p class="s">Powstaje sam, z opisami obwodów i typami kabli.</p></div>
+<div><a class="okno" href="img/sld.webp"><img loading="lazy" src="img/sld.webp" width="726" height="673" alt="Schemat jednokreskowy z obwodami F1 do F9"></a><h3>Schemat jednokreskowy</h3><p class="s">Powstaje sam, z opisami obwodów i typami kabli.</p></div>
 <div><a class="okno" href="img/przod.webp"><img loading="lazy" src="img/przod.webp" width="1143" height="1020" alt="Widok rozdzielnicy z przodu z maskownicą i zaślepkami"></a><h3>Widok z przodu</h3><p class="s">Maskownica z opisami i zaślepkami, z kodem QR.</p></div>
 <div class="caly"><a class="okno" href="img/lista.webp"><img loading="lazy" src="img/lista.webp" width="1254" height="316" alt="Lista kabli z nazwą, kierunkiem, typem, długością i opisem"></a><h3>Lista kabli</h3><p class="s">Nazwa, typ, długość, skąd wchodzi i do czego jest podłączony.</p></div>
 </div>
@@ -175,7 +186,7 @@ footer{background:var(--tusz);color:#d5dde4;padding-block:28px}footer p{margin:0
 
 <section class="w f o">
 <div><h2>Etykiety do naklejenia</h2><p>Na aparaty, zaślepki i przewody. Drukujesz w skali 1:1, wycinasz i naklejasz, bez przepisywania opisów.</p></div>
-<a class="okno" href="img/etykiety.webp"><img loading="lazy" src="img/etykiety.webp" width="1347" height="309" alt="Arkusz etykiet na aparaty w skali jeden do jednego"></a>
+<a class="okno" href="img/etykiety.webp"><img loading="lazy" src="img/etykiety.webp" width="851" height="240" alt="Arkusz etykiet na aparaty w skali jeden do jednego"></a>
 </section>
 
 <section class="w f">
